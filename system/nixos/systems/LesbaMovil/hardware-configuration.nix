@@ -14,21 +14,21 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/mapper/root_crypt";
+    { device = "/dev/mapper/root-crypt";
       fsType = "btrfs";
       options = [ "subvol=@" ];
     };
 
-  boot.initrd.luks.devices."root_crypt".device = "/dev/disk/by-uuid/7f04bbd3-a1ad-407f-a1e1-d7dc83b5e6e1";
+  boot.initrd.luks.devices."root-crypt".device = "/dev/disk/by-uuid/b8a9b10f-d1d1-4023-80e7-972ae61db8a3";
 
   fileSystems."/swap" =
-    { device = "/dev/mapper/root_crypt";
+    { device = "/dev/mapper/root-crypt";
       fsType = "btrfs";
-      options = [ "subvol=@swap" ];
+      options = [ "subvol=@/swap" ];
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/4940-5657";
+    { device = "/dev/disk/by-uuid/11EE-2295";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
