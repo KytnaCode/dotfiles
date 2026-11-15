@@ -4,5 +4,6 @@ return {
   lazy = false,
   opts = {
     bigfile = { enabled = true },
+    input = { enabled = true },
   },
 }
