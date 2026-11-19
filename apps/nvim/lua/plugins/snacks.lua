@@ -5,5 +5,10 @@ return {
   opts = {
     bigfile = { enabled = true },
     input = { enabled = true },
+    notifier = {
+      enabled = true,
+      gap = 2,
+      level = vim.log.levels.INFO,
+    },
   },
 }
