@@ -61,7 +61,10 @@
       enable = true;
       enableWireless = true;
     };
-    kernel.hardening.enable = true;
+    kernel = {
+      enable = true;
+      hardening.enable = true;
+    };
   };
 
   # Use the systemd-boot EFI boot loader.
