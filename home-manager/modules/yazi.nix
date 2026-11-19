@@ -1,8 +1,4 @@
-{
-  inputs,
-  apps,
-  ...
-}: {
+{apps, ...}: {
   pkgs,
   config,
   lib,
@@ -14,7 +10,7 @@ in {
 
   config = mkIf config.custom.programs.yazi.enable {
     home.packages = [
-      inputs.yazi.packages.${pkgs.stdenv.hostPlatform.system}.default
+      pkgs.yazi
     ];
 
     xdg.configFile."yazi".source = apps.yazi;
