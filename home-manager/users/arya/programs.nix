@@ -87,6 +87,6 @@
     podman-compose # Containers.
     wl-clipboard # Copy and paste from terminal.
     libsecret
-    texliveBasic
+    (texliveBasic.withPackages (ps: with ps; [dvipng]))
   ];
 }
