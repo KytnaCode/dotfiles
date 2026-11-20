@@ -100,58 +100,61 @@ in {
       ];
 
       extraPackages = with pkgs; [
-        # Language Servers
-        basedpyright # Python.
-        bash-language-server # Bash.
-        gopls # Go.
-        harper # Spell checker.
-        kdePackages.qtdeclarative # QML.
-        ltex-ls-plus # LanguageTool support.
-        lua-language-server # Lua.
-        nginx-language-server # NGINX configuration files.
-        nixd # Nix.
-        sqls # SQL language server.
-        systemd-lsp # Systemd units.
-        tailwindcss-language-server # Tailwind classes.
-        taplo # TOML.
-        texlab # Latex.
-        typescript-language-server # Javascript & Typescript.
-        vscode-langservers-extracted # HTML, CSS and others.
-        yaml-language-server # YAML.
-
-        # Formatters & Linters
-
         ## Go
         golangci-lint # Formatter and Linter.
+        gopls # LSP.
 
         ## JS & TS.
-        eslint_d # Javascript & Typescript Linter.
-        prettierd # Javascript & Typescript Formatter.
+        eslint_d # Linter.
+        prettierd # Formatter.
+        tailwindcss-language-server # Tailwind classes completion.
+        typescript-language-server # LSP.
+        vscode-langservers-extracted # LSP for HTML, CSS and others.
 
         ## Latex
-        tex-fmt # Latex formatter.
-        texlivePackages.chktex
+        tex-fmt # Formatter.
+        texlab # LSP.
+        texlivePackages.chktex # Linter.
 
         ## Lua
+        lua-language-server # LSP.
         selene # Linter.
         stylua # Formatter.
 
         ## Nix
-        alejandra # Formatter
-        deadnix # Linter
-        statix # Linter
+        alejandra # Formatter.
+        deadnix # Linter.
+        nixd # LSP.
+        statix # Linter.
 
         ## Python
-        ruff
+        basedpyright # LSP.
+        ruff # Linter and Formatter.
 
-        ## Shell.
-        shellcheck
-        shfmt
+        ## QML
+        kdePackages.qtdeclarative # LSP.
 
-        ## YAML.
-        yamlfmt
+        ## SQL
+        sqls # LSP.
 
-        # Misc
+        ## Shell
+        bash-language-server # LSP.
+        shellcheck # Linter.
+        shfmt # Formatter.
+
+        ## TOML
+        taplo # LSP.
+
+        ## YAML
+        yaml-language-server # LSP.
+        yamlfmt # Formatter.
+
+        ## Misc
+        systemd-lsp # LSP for Systemd units.
+        ltex-ls-plus # LSP for LanguageTool support.
+        nginx-language-server # LSP for NGINX configuration files.
+
+        # Tools
         delta # Required by actions-preview-nvim.
         luajitPackages.jsregexp # Required by luasnip.
         ripgrep # Fast grep.
