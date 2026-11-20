@@ -145,6 +145,9 @@ in {
         ## TOML
         taplo # LSP.
 
+        ## Rust
+        rust-analyzer
+
         ## YAML
         yaml-language-server # LSP.
         yamlfmt # Formatter.
