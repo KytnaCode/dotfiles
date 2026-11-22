@@ -35,6 +35,10 @@ if (( $+commands[zoxide] )); then
   eval "$(zoxide init zsh)"
 fi
 
+if (( $+commands[taplo] )); then
+  eval "$(taplo completions zsh)"
+fi
+
 # Keybindings
 autoload -U up-line-or-beginning-search
 autoload -U down-line-or-beginning-search
