@@ -39,6 +39,11 @@ if (( $+commands[taplo] )); then
   eval "$(taplo completions zsh)"
 fi
 
+if (( $+commands[uv] )); then
+  eval "$(uv generate-shell-completion zsh)"
+  eval "$(uvx generate-shell-completion zsh)"
+fi
+
 # Keybindings
 autoload -U up-line-or-beginning-search
 autoload -U down-line-or-beginning-search
