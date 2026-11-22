@@ -33,6 +33,7 @@ return {
       lua = { 'stylua' },
       nix = { 'alejandra' },
       python = { 'ruff_format', 'ruff_fix' },
+      rust = { 'rustfmt' },
       sh = { 'shfmt' },
       tex = { 'tex-fmt' },
       typescript = javascript_formatters,

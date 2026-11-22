@@ -148,6 +148,7 @@ in {
         ## Rust
         clippy
         rust-analyzer
+        rustfmt
 
         ## YAML
         yaml-language-server # LSP.
