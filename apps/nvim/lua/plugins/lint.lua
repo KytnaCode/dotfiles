@@ -8,6 +8,7 @@ return {
       lua = { 'selene' },
       nix = { 'deadnix', 'statix' },
       python = { 'ruff' },
+      rust = { 'clippy' },
       sh = { 'shellcheck' },
       tex = { 'chktex' },
       typescript = { 'eslint_d' },

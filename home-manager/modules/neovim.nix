@@ -146,6 +146,7 @@ in {
         taplo # LSP.
 
         ## Rust
+        clippy
         rust-analyzer
 
         ## YAML
