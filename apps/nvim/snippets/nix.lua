@@ -31,6 +31,10 @@ return {
     d(1, get_visual),
   }),
   s('slinux', { t('x86_64-linux') }),
+  s('slinuxarm', { t('aarch64-linux') }),
+  s('sdarwin', { t('x86_64-darwin') }),
+  s('sdarwinarm', { t('aarch64-darwin') }),
+  s('systems', { t('"x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin"') }),
   s('devsh', {
     t({ 'pkgs.mkShellNoCC {', '' }),
     i(0),
