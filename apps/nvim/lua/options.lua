@@ -8,3 +8,5 @@ vim.o.clipboard = 'unnamedplus'
 vim.o.signcolumn = 'yes:1'
 vim.o.mouse = ''
 vim.o.winborder = 'rounded'
+vim.o.exrc = true
+vim.o.secure = true
