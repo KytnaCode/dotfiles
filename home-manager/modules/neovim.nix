@@ -57,6 +57,7 @@ in {
         blink-cmp # Completion.
         lspkind-nvim # Add vscode-like lspkind indicators to completion menu.
         nvim-lspconfig # LSP config.
+        lazydev-nvim # Best Neovim LSP support.
 
         # UI
         aerial-nvim
