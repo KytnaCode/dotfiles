@@ -3,3 +3,4 @@
 Session.vim
 .harper-dictionary.txt
 ltex.*
+.nvim.lua
