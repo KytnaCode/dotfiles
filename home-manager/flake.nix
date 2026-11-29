@@ -27,11 +27,12 @@
 
   outputs = inputs @ {apps, ...}: let
     modules = import ./modules {inherit apps inputs;};
+    overlays = import ./overlays;
   in {
     # Users in ./users need to be not a module but a higher order function that accept `modules` and possibly other
     # internal parameters and return the final home-manager module.
     homeManagerModules = {
-      arya = import ./users/arya {inherit modules;};
+      arya = import ./users/arya {inherit modules overlays;};
       sasa = import ./users/sasa {inherit modules;};
     };
   };

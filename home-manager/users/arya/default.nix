@@ -1,4 +1,8 @@
-{modules, ...}: {lib, ...}: {
+{
+  modules,
+  overlays,
+  ...
+}: {lib, ...}: {
   imports = with modules;
     [
       bat
@@ -26,19 +30,25 @@
 
   programs.home-manager.enable = true;
 
-  nixpkgs.config.allowUnfreePredicate = pkg:
-    builtins.elem (lib.getName pkg) [
-      "lunacy"
-      "obsidian"
-      "spotify"
-      "discord"
-      "discord-unwrapped"
-      "firefox-esr-140-bin-unwrapped" # TODO: Remove after upgrade to Zotero 11.
+  nixpkgs = {
+    config.allowUnfreePredicate = pkg:
+      builtins.elem (lib.getName pkg) [
+        "lunacy"
+        "obsidian"
+        "spotify"
+        "discord"
+        "discord-unwrapped"
+        "firefox-esr-140-bin-unwrapped" # TODO: Remove after upgrade to Zotero 11.
+      ];
+
+    config.permittedInsecurePackages = [
+      "firefox-esr-140-bin-unwrapped-140.17.0esr" # TODO: Remove after upgrade to Zotero 11.
     ];
 
-  nixpkgs.config.permittedInsecurePackages = [
-    "firefox-esr-140-bin-unwrapped-140.17.0esr" # TODO: Remove after upgrade to Zotero 11.
-  ];
+    overlays = with overlays; [
+      obsidian
+    ];
+  };
 
   nix.settings = {
     extra-substituters = ["https://yazi.cachix.org"];

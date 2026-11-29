@@ -1,0 +1,3 @@
+{
+  obsidian = import ./obsidian.nix;
+}
