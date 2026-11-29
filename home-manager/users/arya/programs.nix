@@ -80,6 +80,7 @@
     beanprice # Same as above.
 
     # System
+    seahorse # Manage secret service.
     bluetui # Bluetooth tui.
     impala # Network tui.
     btop # Resource monitor.
