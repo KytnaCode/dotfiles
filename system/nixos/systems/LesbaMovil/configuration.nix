@@ -96,6 +96,8 @@
     desktopManager.plasma6.enable = true;
 
     fprintd.enable = true;
+
+    gnome.gnome-keyring.enable = true;
   };
 
   hardware.graphics = {
