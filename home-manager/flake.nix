@@ -12,6 +12,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hyprland.url = "git+https://github.com/hyprwm/Hyprland?submodules=1";
+
     yume = {
       url = "github:kytnacode/yume";
       inputs.nixpkgs.follows = "nixpkgs";

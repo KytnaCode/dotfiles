@@ -13,12 +13,15 @@
 
     apps.url = "../../apps";
 
+    hyprland.url = "github:hyprwm/Hyprland";
+
     dotfiles-hm = {
       url = "../../home-manager";
       inputs = {
         nixpkgs.follows = "nixpkgs";
         home-manager.follows = "home-manager";
         apps.follows = "apps";
+        hyprland.follows = "hyprland";
       };
     };
   };
