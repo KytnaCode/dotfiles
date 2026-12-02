@@ -54,6 +54,7 @@
     lunacy # UI Design.
     obsidian # Note taking.
     zotero # Academic research.
+    kdePackages.kclock # Timers and alarm app.
     onlyoffice-desktopeditors # Office suite.
     manuskript # Novel writing software.
     zettlr # Academic writing software.
