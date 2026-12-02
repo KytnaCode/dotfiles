@@ -1,4 +1,21 @@
 local apps = require('apps')
+local hy3 = hl.plugin.hy3
+
+local function move_focus(opts)
+  if hy3 ~= nil then
+    return hy3.move_focus(opts.direction)
+  else
+    return hl.dsp.focus(opts)
+  end
+end
+
+local function move_window(opts)
+  if hy3 ~= nil then
+    return hy3.move_window(opts.direction)
+  else
+    return hl.dsp.window.move(opts)
+  end
+end
 
 hl.bind('SUPER + SHIFT + n', hl.dsp.exec_cmd('swaync-client -t -sw'))
 
@@ -11,10 +28,10 @@ hl.bind('SUPER + p', hl.dsp.exec_cmd('hyprquickshot -n'))
 hl.bind('SUPER + d', hl.dsp.exec_cmd('vicinae toggle'))
 
 -- Windows
-hl.bind('SUPER + h', hl.dsp.focus({ direction = 'l' }))
-hl.bind('SUPER + j', hl.dsp.focus({ direction = 'd' }))
-hl.bind('SUPER + k', hl.dsp.focus({ direction = 'u' }))
-hl.bind('SUPER + l', hl.dsp.focus({ direction = 'r' }))
+hl.bind('SUPER + h', move_focus({ direction = 'l' }))
+hl.bind('SUPER + j', move_focus({ direction = 'd' }))
+hl.bind('SUPER + k', move_focus({ direction = 'u' }))
+hl.bind('SUPER + l', move_focus({ direction = 'r' }))
 
 local step_size = 50
 
@@ -38,7 +55,7 @@ local function move(direction)
       return
     end
 
-    hl.dispatch(hl.dsp.window.move({ direction = direction }))
+    hl.dispatch(move_window({ direction = direction }))
   end
 end
 

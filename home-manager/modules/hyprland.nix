@@ -33,7 +33,14 @@
     };
 
     xdg.configFile = {
-      "hypr".source = apps.hyprland;
+      "hypr" = {
+        source = apps.hyprland;
+        recursive = true;
+      };
+
+      "hypr/nix.lua".text = with pkgs.hyprlandPlugins; ''
+        hl.plugin.load('${hy3}/lib/libhy3.so');
+      '';
 
       "xdg-desktop-portal-termfilechooser/config".text = ''
         [filechooser]

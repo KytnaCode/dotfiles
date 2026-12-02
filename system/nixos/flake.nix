@@ -13,8 +13,6 @@
 
     apps.url = "../../apps";
 
-    hyprland.url = "github:hyprwm/Hyprland";
-
     dotfiles-hm = {
       url = "../../home-manager";
       inputs = {

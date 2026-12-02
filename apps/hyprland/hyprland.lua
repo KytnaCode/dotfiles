@@ -1,4 +1,6 @@
 -- Load modules.
+pcall(require, 'nix') -- Nix specific settings (including nix-managed plugins).
+
 require('window_rules')
 require('keymaps')
 require('autostart')
@@ -29,4 +31,10 @@ hl.layer_rule({
   blur = true,
   ignore_alpha = 0,
   match = { namespace = 'vicinae' },
+})
+
+hl.config({
+  general = {
+    layout = 'hy3',
+  },
 })
