@@ -14,6 +14,7 @@ local servers = {
   -- 'pylsp',
   'qmlls',
   'rust_analyzer',
+  'shuck',
   'sqls',
   'systemd_lsp',
   'tailwindcss',

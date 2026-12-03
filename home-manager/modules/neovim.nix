@@ -139,9 +139,7 @@ in {
         sqls # LSP.
 
         ## Shell
-        bash-language-server # LSP.
-        shellcheck # Linter.
-        shfmt # Formatter.
+        inputs.shuck.packages.${pkgs.stdenv.hostPlatform.system}.default
 
         ## TOML
         taplo # LSP.

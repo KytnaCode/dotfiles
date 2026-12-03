@@ -17,6 +17,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    shuck = {
+      url = "github:ewhauser/shuck";
+      # Flake supports x86_64-darwin and current nixpkgs return an evaluation error as it
+      # support has been dropped.
+      # inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     block-sort-nvim = {
       url = "github:kytnacode/block-sort.nvim";
       inputs.nixpkgs.follows = "nixpkgs";
