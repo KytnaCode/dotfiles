@@ -59,7 +59,7 @@ local window_rules = {
     },
     center = true,
     float = true,
-    size = '750 650',
+    size = '1250 850',
   },
   {
     name = 'Obsidian Community Plugins',
@@ -69,7 +69,7 @@ local window_rules = {
     },
     center = true,
     float = true,
-    size = '850 700',
+    size = '1400 900',
   },
 
   -- File chooser
