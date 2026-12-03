@@ -31,6 +31,7 @@
       jq
       efibootmgr
       yq-go
+      unzip
 
       # Enable Qt wayland support
       qt5.qtwayland
