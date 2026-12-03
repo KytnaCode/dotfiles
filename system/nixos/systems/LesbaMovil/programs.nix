@@ -30,6 +30,7 @@
       netcat-gnu
       jq
       efibootmgr
+      yq-go
 
       # Enable Qt wayland support
       qt5.qtwayland
