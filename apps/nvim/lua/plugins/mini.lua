@@ -15,10 +15,5 @@ return {
     require('mini.cursorword').setup()
 
     require('mini.indentscope').setup()
-
-    require('mini.sessions').setup({
-      autoread = true,
-      autowrite = false,
-    })
   end,
 }
