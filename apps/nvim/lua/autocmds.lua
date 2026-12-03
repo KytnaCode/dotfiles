@@ -158,3 +158,12 @@ cmd('VimLeavePre', {
     end
   end,
 })
+
+local cmdheight_group = 'FixCmdHeight'
+
+group(cmdheight_group, { clear = true })
+
+cmd('VimResized', {
+  desc = 'fix cmdheight',
+  command = 'set cmdheight=1',
+})
