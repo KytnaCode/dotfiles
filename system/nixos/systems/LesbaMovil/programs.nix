@@ -13,6 +13,8 @@
       enable = true;
       openFirewall = true;
     };
+
+    kdeconnect.enable = true;
   };
 
   environment = {
