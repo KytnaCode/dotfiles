@@ -4,44 +4,44 @@
 
 # Helpers
 source_if_exists() {
-  if [[ -f "$1" ]]; then
-    source "$1"
-  fi
+	if [[ -f "$1" ]]; then
+		source "$1" # shuck: ignore=C002
+	fi
 }
 
 variablesFile="$HOME/.variables.zsh"
 overridesFile="$HOME/.nix-overrides.zshrc"
 
-source_if_exists "$variablesFile" 
+source_if_exists "$variablesFile"
 
 if [[ -f "$ZSH_CUSTOM_ANTIDOTE_PATH" ]]; then
-  source "$ZSH_CUSTOM_ANTIDOTE_PATH"
-  antidote load
+	source "$ZSH_CUSTOM_ANTIDOTE_PATH" # shuck: ignore=C002
+	antidote load
 fi
 
-if (( $+commands[direnv] )); then
-  eval "$(direnv hook zsh)"
+if (($ + commands[direnv])); then
+	eval "$(direnv hook zsh)"
 fi
 
-if (( $+commands[bun] )); then
-  eval "$(bun completions)"
+if (($ + commands[bun])); then
+	eval "$(bun completions)"
 fi
 
-if (( $+commands[starship] )); then
-  eval "$(starship init zsh)"
+if (($ + commands[starship])); then
+	eval "$(starship init zsh)"
 fi
 
-if (( $+commands[zoxide] )); then
-  eval "$(zoxide init zsh)"
+if (($ + commands[zoxide])); then
+	eval "$(zoxide init zsh)"
 fi
 
-if (( $+commands[taplo] )); then
-  eval "$(taplo completions zsh)"
+if (($ + commands[taplo])); then
+	eval "$(taplo completions zsh)"
 fi
 
-if (( $+commands[uv] )); then
-  eval "$(uv generate-shell-completion zsh)"
-  eval "$(uvx generate-shell-completion zsh)"
+if (($ + commands[uv])); then
+	eval "$(uv generate-shell-completion zsh)"
+	eval "$(uvx generate-shell-completion zsh)"
 fi
 
 # Keybindings
@@ -56,7 +56,7 @@ bindkey "^[OA" up-line-or-beginning-search
 bindkey "^[OB" down-line-or-beginning-search
 
 # Configuration
-COMPLETION_WAITING_DOTS="true"
+COMPLETION_WAITING_DOTS="true" # shuck: ignore=C001
 
 ## Case insensitive completion
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
