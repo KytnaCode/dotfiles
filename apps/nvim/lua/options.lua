@@ -10,3 +10,4 @@ vim.o.mouse = ''
 vim.o.winborder = 'rounded'
 vim.o.exrc = true
 vim.o.secure = true
+vim.o.sessionoptions = 'blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions'
