@@ -25,6 +25,13 @@
 
   environment.pathsToLink = ["/share/xdg-desktop-portal" "/share/applications"];
 
+  swapDevices = [
+    {
+      device = "/swap/swapfile";
+      size = 24 * 1024; # 24 GiB.
+    }
+  ];
+
   home-manager = {
     useGlobalPkgs = false;
     useUserPackages = true;
