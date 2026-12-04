@@ -33,6 +33,10 @@ hl.bind('SUPER + j', move_focus({ direction = 'd' }))
 hl.bind('SUPER + k', move_focus({ direction = 'u' }))
 hl.bind('SUPER + l', move_focus({ direction = 'r' }))
 
+if hy3 ~= nil then
+  hl.bind('SUPER + g', hy3.make_group('tab'))
+end
+
 local step_size = 100
 local margins = {
   u = 40,
