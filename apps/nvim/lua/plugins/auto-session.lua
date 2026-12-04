@@ -6,15 +6,11 @@ return {
   ---@type AutoSession.Config
   opts = {
     allowed_dirs = {
-      '~/Documents/Code/**',
-      '~/Documents/*',
-      '/etc/dotfiles',
-      '/etc/nixos',
+      '/etc/dotfiles/',
+      '~/Documents/**',
     },
     suppressed_dirs = {
-      '~/',
-      '~/Downloads',
-      '~/.config/**',
+      '~/Documents/pkm/',
     },
     bypass_save_filetypes = {
       'help',
