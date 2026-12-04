@@ -70,4 +70,10 @@ alias todayd='mkdir "$(date -I)"'
 alias todayf='touch "$(date -I)"'
 alias cdtoday='cd "$(date -I)"'
 
+# Functions
+
+runbg() {
+	($SHELL -c "$@" >/dev/null 2>&1 &)
+}
+
 source_if_exists "$overridesFile"
