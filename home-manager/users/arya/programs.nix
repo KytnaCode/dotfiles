@@ -50,20 +50,20 @@
   home.packages = with pkgs; [
     # Productivity
     brave # Old browser, migrating to floorp.
-    floorp-bin # Browser.
-    lunacy # UI Design.
-    obsidian # Note taking.
-    zotero # Academic research.
-    kdePackages.kclock # Timers and alarm app.
-    onlyoffice-desktopeditors # Office suite.
-    manuskript # Novel writing software.
-    zettlr # Academic writing software.
-    filen-desktop # Cloud storage.
     filen-cli # Cloud storage.
+    filen-desktop # Cloud storage.
+    floorp-bin # Browser.
+    kdePackages.kclock # Timers and alarm app.
+    lunacy # UI Design.
+    manuskript # Novel writing software.
+    obsidian # Note taking.
+    onlyoffice-desktopeditors # Office suite.
+    zettlr # Academic writing software.
+    zotero # Academic research.
 
     # Communication
-    signal-desktop # Messaging app.
     discord # Messaging app.
+    signal-desktop # Messaging app.
 
     # Entertainment
     spotify # I cannot live without music.
@@ -81,16 +81,15 @@
     beanprice # Same as above.
 
     # System
-    rclone # Sync cloud storage.
-    unzip # Handle zip files.
-    seahorse # Manage secret service.
-    bluetui # Bluetooth tui.
-    impala # Network tui.
-    btop # Resource monitor.
-    libnotify # notify-send command.
-    podman-compose # Containers.
-    wl-clipboard # Copy and paste from terminal.
-    libsecret
     (texliveBasic.withPackages (ps: with ps; [dvipng]))
+    bluetui # Bluetooth tui.
+    btop # Resource monitor.
+    impala # Network tui.
+    libnotify # notify-send command.
+    libsecret
+    podman-compose # Containers.
+    rclone # Sync cloud storage. unzip # Handle zip files.
+    seahorse # Manage secret service.
+    wl-clipboard # Copy and paste from terminal.
   ];
 }
