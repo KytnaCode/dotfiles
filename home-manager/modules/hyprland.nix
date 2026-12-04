@@ -12,9 +12,10 @@
 
   config = lib.mkIf config.custom.programs.hyprland.enable {
     home.packages = with pkgs; [
-      swaynotificationcenter
-      mpvpaper
+      hypridle
       inputs.hyprquickshot.packages.${pkgs.stdenv.hostPlatform.system}.default
+      mpvpaper
+      swaynotificationcenter
       vicinae
     ];
 
