@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/usr/bin/env zsh
 # All environment ZSH_CUSTOM_* variables are mean to be set in variablesFile to adjust platform dependent behaviours
 # like get antidote path.
 
@@ -19,27 +19,27 @@ if [[ -f "$ZSH_CUSTOM_ANTIDOTE_PATH" ]]; then
 	antidote load
 fi
 
-if (( $+commands[direnv])); then
+if (($+commands[direnv])); then
 	eval "$(direnv hook zsh)"
 fi
 
-if (( $+commands[bun])); then
+if (($+commands[bun])); then
 	eval "$(bun completions)"
 fi
 
-if (( $+commands[starship])); then
+if (($+commands[starship])); then
 	eval "$(starship init zsh)"
 fi
 
-if (( $+commands[zoxide])); then
+if (($+commands[zoxide])); then
 	eval "$(zoxide init zsh)"
 fi
 
-if (( $+commands[taplo])); then
+if (($+commands[taplo])); then
 	eval "$(taplo completions zsh)"
 fi
 
-if (( $+commands[uv])); then
+if (($+commands[uv])); then
 	eval "$(uv generate-shell-completion zsh)"
 	eval "$(uvx generate-shell-completion zsh)"
 fi
