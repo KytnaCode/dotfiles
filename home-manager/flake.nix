@@ -34,7 +34,7 @@
     };
 
     block-sort-nvim = {
-      url = "github:kytnacode/block-sort.nvim";
+      url = "github:kytnacode/block-sort.nvim/v0.1.2";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

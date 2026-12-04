@@ -52,11 +52,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1785973152,
-        "narHash": "sha256-S5qhMHADJRf1lKrBtzJ89cmptgYm9P7PmYEO8CDQdvA=",
+        "lastModified": 1796407707,
+        "narHash": "sha256-BQZbeEr1gAq+9pfeRbLeD/rY8rawjetBPoUlbRaFy3s=",
         "owner": "kytnacode",
         "repo": "block-sort.nvim",
-        "rev": "92d6668138260aa39aaefa6dc3c46d807eb1d56d",
+        "rev": "710caf5ec07d1b44e2406cc4d2c50defb59a2ec8",
         "type": "github"
       },
       "original": {
