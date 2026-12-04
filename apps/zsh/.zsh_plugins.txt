@@ -10,6 +10,7 @@ junegunn/fzf kind:fpath
 reegnz/jq-zsh-plugin
 wehlando/efibootmgr-zsh-completion kind:fpath
 Tarrasch/zsh-bd
+MenkeTechnologies/zsh-cargo-completion
 
 # Oh My Zsh
 getantidote/use-omz
