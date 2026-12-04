@@ -25,19 +25,31 @@ map('n', '<leader>a', '<CMD>AerialToggle!<CR>', opts({ desc = 'toggle aerial' })
 -- Snippets
 
 -- Pickers
-local builtin = require('telescope.builtin')
-map('n', '<leader>ff', builtin.find_files, opts({ desc = 'find files' }))
-map('n', '<leader>fg', builtin.live_grep, opts({ desc = 'live grep' }))
-map('n', '<leader>fl', builtin.buffers, opts({ desc = 'search buffers' }))
-map('n', '<leader>fc', builtin.git_commits, opts({ desc = 'search buffers' }))
-map(
-  'n',
-  '<leader>fb',
-  builtin.current_buffer_fuzzy_find,
-  opts({
-    desc = 'fuzzy find in current buffer',
-  })
-)
+local pickers = Snacks.picker
+
+map('n', '<leader>fcc', pickers.commands, opts({ desc = 'find commands' }))
+map('n', '<leader>fch', pickers.command_history, opts({ desc = 'find command history' }))
+map('n', '<leader>ff', pickers.files, opts({ desc = 'find files' }))
+map('n', '<leader>fhb', pickers.git_branches, opts({ desc = 'find git branches' }))
+map('n', '<leader>fhd', pickers.git_diff, opts({ desc = 'pick git diff' }))
+map('n', '<leader>fhb', pickers.git_log, opts({ desc = 'find git log' }))
+map('n', '<leader>fhs', pickers.git_stash, opts({ desc = 'find git stash' }))
+map('n', '<leader>fhh', pickers.git_status, opts({ desc = 'find git status' }))
+map('n', '<leader>fg', pickers.grep, opts({ desc = 'grep' }))
+map('n', '<leader>fb', pickers.lines, opts({ desc = 'search lines' }))
+map('n', '<leader>fmh', pickers.help, opts({ desc = 'search help files' }))
+map('n', '<leader>fmk', pickers.keymaps, opts({ desc = 'search keymaps' }))
+map('n', '<leader>fmm', pickers.marks, opts({ desc = 'search marks' }))
+map('n', '<leader>fmn', pickers.notifications, opts({ desc = 'search notifications' }))
+map('n', '<leader>fmp', pickers.pickers, opts({ desc = 'search pickers' }))
+map('n', '<leader>fu', pickers.undo, opts({ desc = 'pick undo' }))
+map('n', '<leader>fld', pickers.lsp_declarations, opts({ desc = 'lsp declarations' }))
+map('n', '<leader>flf', pickers.lsp_definitions, opts({ desc = 'lsp definitions' }))
+map('n', '<leader>flm', pickers.lsp_implementations, opts({ desc = 'lsp implementations' }))
+map('n', '<leader>fli', pickers.lsp_incoming_calls, opts({ desc = 'lsp incoming calls' }))
+map('n', '<leader>flo', pickers.lsp_outgoing_calls, opts({ desc = 'lsp doutgoing calls' }))
+map('n', '<leader>flr', pickers.lsp_references, opts({ desc = 'lsp references' }))
+
 -- File tree.
 map('n', '<leader>tt', '<CMD>Neotree toggle<CR>', opts({ desc = 'Toggle file tree' }))
 
