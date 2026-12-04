@@ -81,6 +81,7 @@
     beanprice # Same as above.
 
     # System
+    rclone # Sync cloud storage.
     unzip # Handle zip files.
     seahorse # Manage secret service.
     bluetui # Bluetooth tui.
