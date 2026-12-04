@@ -39,7 +39,9 @@
         recursive = true;
       };
 
-      "hypr/nix.lua".text = with pkgs.hyprlandPlugins; ''
+      "hypr/nix.lua".text = let
+        hy3 = inputs.hy3.packages.${pkgs.stdenv.hostPlatform.system}.default;
+      in ''
         hl.plugin.load('${hy3}/lib/libhy3.so');
       '';
 

@@ -11,6 +11,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    hyprland.url = "github:hyprwm/Hyprland/v0.57.0";
+
     apps.url = "../../apps";
 
     dotfiles-hm = {
