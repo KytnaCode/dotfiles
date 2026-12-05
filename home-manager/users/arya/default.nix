@@ -46,9 +46,9 @@
       "firefox-esr-140-bin-unwrapped-140.17.0esr" # TODO: Remove after upgrade to Zotero 11.
     ];
 
-    overlays = with overlays; [
-      obsidian
-    ];
+    # overlays = with overlays; [
+    #   obsidian # No longer necessary.
+    # ];
   };
 
   nix.settings = {
