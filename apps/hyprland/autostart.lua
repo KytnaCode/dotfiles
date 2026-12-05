@@ -1,9 +1,6 @@
 local apps = require('apps')
 
 local autostart_applications = {
-  notification_daemon = {
-    cmd = apps.notification_daemon,
-  },
   wallpaper = {
     cmd = apps.wallpaper_daemon,
   },
