@@ -91,5 +91,8 @@
     rclone # Sync cloud storage. unzip # Handle zip files.
     seahorse # Manage secret service.
     wl-clipboard # Copy and paste from terminal.
+
+    # Misc
+    godot
   ];
 }
