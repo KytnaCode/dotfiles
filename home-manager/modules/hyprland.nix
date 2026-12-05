@@ -7,7 +7,9 @@
   config,
   pkgs,
   ...
-}: {
+}: let
+  hyprcapture = inputs.hyprcapture.packages.${pkgs.stdenv.hostPlatform.system}.hyprcapture;
+in {
   options.custom.programs.hyprland.enable = lib.mkEnableOption "enable hyprland";
 
   config = lib.mkIf config.custom.programs.hyprland.enable {
@@ -16,6 +18,7 @@
       inputs.hyprquickshot.packages.${pkgs.stdenv.hostPlatform.system}.default
       swaynotificationcenter
       vicinae
+      hyprcapture
     ];
 
     xdg.portal = {
@@ -38,7 +41,9 @@
         recursive = true;
       };
 
-      "hypr/nix.lua".text = '''';
+      "hypr/nix.lua".text = ''
+        hl.plugin.load('${hyprcapture}/lib/libhyprcapture.so');
+      '';
 
       "xdg-desktop-portal-termfilechooser/config".text = ''
         [filechooser]

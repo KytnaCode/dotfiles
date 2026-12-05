@@ -19,6 +19,11 @@
 
     hyprland.url = "github:hyprwm/Hyprland";
 
+    hyprcapture = {
+      url = "github:gfhdhytghd/HyprCapture/hyprland-master";
+      inputs.hyprland.follows = "hyprland";
+    };
+
     shuck = {
       url = "github:ewhauser/shuck";
       # Flake supports x86_64-darwin and current nixpkgs return an evaluation error as it

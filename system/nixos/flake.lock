@@ -75,6 +75,7 @@
         "home-manager": [
           "home-manager"
         ],
+        "hyprcapture": "hyprcapture",
         "hyprland": [
           "hyprland"
         ],
@@ -165,6 +166,40 @@
         "owner": "nix-community",
         "ref": "master",
         "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "hyprcapture": {
+      "inputs": {
+        "hyprland": [
+          "dotfiles-hm",
+          "hyprland"
+        ],
+        "nixpkgs": [
+          "dotfiles-hm",
+          "hyprcapture",
+          "hyprland",
+          "nixpkgs"
+        ],
+        "systems": [
+          "dotfiles-hm",
+          "hyprcapture",
+          "hyprland",
+          "systems"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796349287,
+        "narHash": "sha256-QuMJFZJuTSOW1FOL+XrXR2AJrf3FeeBSGr41EkV1VFU=",
+        "owner": "gfhdhytghd",
+        "repo": "HyprCapture",
+        "rev": "7d15cadf222e19509302c03966af05730ba61620",
+        "type": "github"
+      },
+      "original": {
+        "owner": "gfhdhytghd",
+        "ref": "hyprland-master",
+        "repo": "HyprCapture",
         "type": "github"
       }
     },

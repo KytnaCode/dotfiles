@@ -1,5 +1,6 @@
 local apps = require('apps')
 local hy3 = hl.plugin.hy3
+local hyprcapture = hl.plugin.hyprcapture
 
 local function move_focus(opts)
   if hy3 ~= nil then
@@ -25,6 +26,18 @@ hl.bind('SUPER + b', hl.dsp.exec_cmd(apps.browser))
 -- Utils
 hl.bind('SUPER + p', hl.dsp.exec_cmd('hyprquickshot -n'))
 
+--- Screenshots.
+if hyprcapture then
+  hl.bind('SUPER + p', hyprcapture.open_editor)
+  hl.bind('PRINT', function()
+    hyprcapture.quick('fullscreen')
+  end)
+  hl.bind('SUPER + SHIFT + p', function()
+    hyprcapture.quick('fullscreen')
+  end)
+end
+
+--- Quick Prompt.
 hl.bind('SUPER + d', hl.dsp.exec_cmd('vicinae toggle'))
 
 -- Windows
