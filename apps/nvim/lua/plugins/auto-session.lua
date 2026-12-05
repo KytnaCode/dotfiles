@@ -7,10 +7,7 @@ return {
   opts = {
     allowed_dirs = {
       '/etc/dotfiles/',
-      '~/Documents/**',
-    },
-    suppressed_dirs = {
-      '~/Documents/pkm/',
+      '~/Documents/Code/**',
     },
     bypass_save_filetypes = {
       'help',
