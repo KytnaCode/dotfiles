@@ -14,6 +14,7 @@
   ssh = import ./ssh.nix {inherit apps;};
   starship = import ./starship.nix {inherit apps;};
   tmux = import ./tmux.nix {inherit apps;};
+  user-dirs = import ./user-dirts.nix;
   yamlfmt = import ./yamlfmt.nix {inherit apps;};
   yazi = import ./yazi.nix {inherit apps;};
   zellij = import ./zellij.nix {inherit apps;};

@@ -19,6 +19,7 @@
       tmux
       yamlfmt
       yazi
+      user-dirs
       zellij
       zsh
     ]
@@ -62,6 +63,8 @@
       enable = false;
       japaneseKeyboard = true;
     };
+
+    xdg.user-dirs.enable = true;
 
     services.language-tool.enable = true;
   };
