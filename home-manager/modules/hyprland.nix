@@ -15,7 +15,6 @@ in {
   config = lib.mkIf config.custom.programs.hyprland.enable {
     home.packages = with pkgs; [
       hypridle
-      inputs.hyprquickshot.packages.${pkgs.stdenv.hostPlatform.system}.default
       swaynotificationcenter
       vicinae
       hyprcapture

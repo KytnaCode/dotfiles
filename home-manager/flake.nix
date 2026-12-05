@@ -7,11 +7,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprquickshot = {
-      url = "github:jamdon2/hyprquickshot";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     yume = {
       url = "github:kytnacode/yume";
       inputs.nixpkgs.follows = "nixpkgs";
