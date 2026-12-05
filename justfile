@@ -3,6 +3,7 @@ nix-update:
 
 nix-update-full:
   nix flake update --flake ./system/nixos
+  nix flake update --flake ./home-manager 
 
 nix-reload: nix-update
   sudo nixos-rebuild switch
