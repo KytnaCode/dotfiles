@@ -14,7 +14,6 @@
     home.packages = with pkgs; [
       hypridle
       inputs.hyprquickshot.packages.${pkgs.stdenv.hostPlatform.system}.default
-      mpvpaper
       swaynotificationcenter
       vicinae
     ];
