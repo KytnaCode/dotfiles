@@ -7,6 +7,7 @@ local servers = {
   'hls',
   'html',
   'jsonls',
+  'just',
   'ltex_plus',
   'lua_ls',
   'nginx_language_server',

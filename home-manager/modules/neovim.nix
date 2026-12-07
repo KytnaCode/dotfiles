@@ -155,6 +155,7 @@ in {
         yamlfmt # Formatter.
 
         ## Misc
+        just-lsp # LSP for justfiles.
         systemd-lsp # LSP for Systemd units.
         ltex-ls-plus # LSP for LanguageTool support.
         nginx-language-server # LSP for NGINX configuration files.
