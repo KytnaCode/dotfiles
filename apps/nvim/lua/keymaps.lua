@@ -12,8 +12,10 @@ local function opts(extend)
 end
 
 -- Editing
-map('n', 'd', '"_d', opts({ desc = 'delete' }))
-map({ 'n', 'o' }, 'x', 'd', opts({ desc = 'cut' }))
+map('n', 'd', '"_d', opts({ desc = 'delete without copying' }))
+map({ 'n', 'o' }, 'x', 'd', opts({ desc = 'cut without copying' }))
+map({ 'n', 'x' }, 'c', '"_c', opts({ desc = 'change without copying' }))
+map({ 'n', 'x' }, 'C', '"_C', opts({ desc = 'change without copying' }))
 map('n', '<leader>rn', '<CMD>Lspsaga rename<CR>', opts({ desc = 'rename symbol' }))
 map('n', '<leader>ca', require('actions-preview').code_actions, opts({ desc = 'code action' }))
 map('n', 'rD', '<CMD>Glance definitions<CR>')
