@@ -85,6 +85,19 @@ local window_rules = {
   },
 }
 
+-- Zettlr doesn't set initial title, so use an event handler.
+hl.on('window.title', function(w)
+  if w == nil or w.class ~= 'zettlr' then
+    return
+  end
+
+  if w.title == 'Preferences' then
+    hl.dispatch(hl.dsp.window.float({ window = w, action = 'set' }))
+    hl.dispatch(hl.dsp.window.resize({ x = 1280, y = 850, window = w }))
+    hl.dispatch(hl.dsp.window.center({ window = w }))
+  end
+end)
+
 for _, rule in ipairs(window_rules) do
   hl.window_rule(rule)
 end
