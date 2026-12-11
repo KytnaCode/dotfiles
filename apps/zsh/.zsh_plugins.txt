@@ -1,8 +1,5 @@
 mattmc3/ez-compinit # Must be at the top of the file.
 
-# Utils.
-akash329d/zsh-alias-finder
-
 # Completions.
 zsh-users/zsh-completions
 JBarberU/zsh-justfile
