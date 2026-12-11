@@ -17,6 +17,7 @@
     zsh = {
       zshrc = self + "/zsh/.zshrc";
       plugins = self + "/zsh/.zsh_plugins.txt";
+      config = self + "/zsh/config";
     };
   };
 }

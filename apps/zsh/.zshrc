@@ -2,6 +2,19 @@
 # All environment ZSH_CUSTOM_* variables are mean to be set in variablesFile to adjust platform dependent behaviours
 # like get antidote path.
 
+# Custom zsh configuration files are placed in ZSH_CONFIG_DIR, if it is already set, use that dir, if not, fallback to other locations.
+if [[ ! -v ZSH_CONFIG_DIR ]]; then
+	if [[ -v XDG_CONFIG_HOME ]]; then
+		ZSH_CONFIG_DIR="$XDG_CONFIG_HOME/zsh"
+	elif [[ -v HOME ]]; then
+		ZSH_CONFIG_DIR="$HOME/.config/zsh"
+	elif [[ -v USER ]]; then
+		ZSH_CONFIG_DIR="/home/$USER/.config/zsh"
+	else
+		echo "unable to find zsh configuration dir, aliasses and other config may not work"
+	fi
+fi
+
 # Helpers
 source_if_exists() {
 	if [[ -f "$1" ]]; then
@@ -69,6 +82,10 @@ alias jrctl='journalctl -xeb'
 alias todayd='mkdir "$(date -I)"'
 alias todayf='touch "$(date -I)"'
 alias cdtoday='cd "$(date -I)"'
+
+find "$ZSH_CONFIG_DIR/aliasses" -type f \( -name '*.sh' -o -name '*.zsh' \) -print0 | while IFS= read -r -d '' file; do
+	source_if_exists "$file"
+done
 
 # Functions
 

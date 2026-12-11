@@ -20,7 +20,10 @@
 
       ".variables.zsh".text = ''
         export ZSH_CUSTOM_ANTIDOTE_PATH="${pkgs.antidote}/share/antidote/antidote.zsh"
+        export ZSH_CONFIG_DIR="$XDG_CONFIG_HOME/zsh"
       '';
     };
+
+    xdg.configFile."zsh".source = apps.zsh.config;
   };
 }
