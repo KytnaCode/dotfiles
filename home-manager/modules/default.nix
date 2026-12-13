@@ -2,7 +2,7 @@
   apps,
   inputs,
 }: {
-  bat = import ./bat.nix {inherit apps;};
+  bat = import ./bat.nix {inherit apps inputs;};
   direnv = ./direnv.nix;
   git = import ./git.nix {inherit apps;};
   hyprland = import ./hyprland.nix {inherit apps inputs;};

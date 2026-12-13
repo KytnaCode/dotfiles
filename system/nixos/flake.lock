@@ -83,7 +83,8 @@
           "nixpkgs"
         ],
         "shuck": "shuck",
-        "yume": "yume"
+        "yume": "yume",
+        "yume-bat": "yume-bat"
       },
       "locked": {
         "path": "../../home-manager",
@@ -621,6 +622,28 @@
         "type": "github"
       }
     },
+    "sublime-theme-yml": {
+      "inputs": {
+        "nixpkgs": [
+          "dotfiles-hm",
+          "yume-bat",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797145901,
+        "narHash": "sha256-ZkMe5Bi15Qwspx633PeeiiufQoqiUrkENkaEEPlzn5M=",
+        "owner": "kytnacode",
+        "repo": "sublime-theme-yml",
+        "rev": "be1c2971a074a5702e82242bb6e66e9fe864640c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kytnacode",
+        "repo": "sublime-theme-yml",
+        "type": "github"
+      }
+    },
     "systems": {
       "locked": {
         "lastModified": 1681028828,
@@ -722,6 +745,28 @@
       "original": {
         "owner": "kytnacode",
         "repo": "yume",
+        "type": "github"
+      }
+    },
+    "yume-bat": {
+      "inputs": {
+        "nixpkgs": [
+          "dotfiles-hm",
+          "nixpkgs"
+        ],
+        "sublime-theme-yml": "sublime-theme-yml"
+      },
+      "locked": {
+        "lastModified": 1797145968,
+        "narHash": "sha256-JzxMj9RLkoHm2jGI8HbgAQm2ug8skOIWoNL4BcHLZPk=",
+        "owner": "kytnacode",
+        "repo": "yume-bat",
+        "rev": "45b670d0ab06e79bb0fddbf73d377558b26432d3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kytnacode",
+        "repo": "yume-bat",
         "type": "github"
       }
     }
