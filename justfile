@@ -17,5 +17,14 @@ lint:
     deadnix .
     selene .
 
-fetch:
+fetch: setup-scripts
     ./scripts/.venv/bin/python3 scripts/fetch-files.py remote-files.yml
+
+[working-directory('scripts')]
+setup-scripts:
+    #!/usr/bin/env sh
+
+    if [ ! -d '.venv' ]; then
+      python3 -m venv .venv
+      .venv/bin/pip3 install -r requirements.txt
+    fi
