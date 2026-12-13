@@ -94,6 +94,7 @@
 
     # Misc
     cava
+    tree
     godot
   ];
 }
