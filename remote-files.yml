@@ -1,6 +1,6 @@
 files:
   - repo: "https://github.com/kytnacode/yume-kitty"
-    rev: "7bdc4edda8fa09bb63c1c70946b9832deab3d2c5"
+    rev: "6bdffeb164d4d6aea945dad9b428c37d8baa9ac3"
     path: "yume.conf"
-    sha256: "b20560bc034cfd924ad332f1b68375d458534eca0c99026831db927a12b5f141"
+    sha256: "3bd08a889d0e54cf7851e9068f04e2d8d119a2f9b10b72fa84a3f35a5bd9f2a6"
     target: "apps/kitty/theme.conf"
