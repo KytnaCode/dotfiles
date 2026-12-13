@@ -93,6 +93,7 @@
     wl-clipboard # Copy and paste from terminal.
 
     # Misc
+    cava
     godot
   ];
 }
