@@ -98,6 +98,9 @@
   # Set your time zone.
   time.timeZone = "America/Mazatlan";
 
+  # Disable fingertrip auth as it causes sddm hangs.
+  security.pam.services.login.fprintAuth = false;
+
   services = {
     displayManager.sddm.enable = true;
     desktopManager.plasma6.enable = true;
