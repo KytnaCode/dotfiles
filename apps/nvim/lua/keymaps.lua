@@ -28,6 +28,9 @@ map('n', '<leader>o', function()
   vim.ui.open(target)
 end, opts({ desc = 'open URL' }))
 
+-- Terminal
+map('t', '<C-j>', [[<C-\><C-n>]], opts({ desc = 'Unfocus terminal' }))
+
 -- Snippets
 
 -- Pickers
