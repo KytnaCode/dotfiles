@@ -50,9 +50,11 @@ if hy3 ~= nil then
   hl.bind('SUPER + g', hy3.make_group('tab'))
 end
 
+local topbar_height = 30
+
 local step_size = 100
 local margins = {
-  u = 40,
+  u = topbar_height + 20,
   d = 20,
   l = 20,
   r = 20,
@@ -211,6 +213,8 @@ local function move(direction, slide)
 
     if m ~= nil and win ~= nil and win.floating then
       _move_floating({ direction = direction, slide = slide })
+
+      return
     end
 
     hl.dispatch(move_window({ direction = direction }))
