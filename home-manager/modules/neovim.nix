@@ -8,7 +8,8 @@
   config,
   ...
 }:
-with lib; let
+with lib;
+let
   cfg = config.custom.programs.neovim;
 
   # Custom neovim package that allow plugins to be managed by Lazy.nvim but installed by nix,
@@ -123,6 +124,9 @@ in {
         selene # Linter.
         stylua # Formatter.
 
+        ## Markdown
+        rumdl
+
         ## Nix
         alejandra # Formatter.
         deadnix # Linter.
@@ -136,6 +140,11 @@ in {
         ## QML
         kdePackages.qtdeclarative # LSP.
 
+        ## Rust
+        clippy
+        rust-analyzer
+        rustfmt
+
         ## SQL
         sqls # LSP.
 
@@ -144,11 +153,6 @@ in {
 
         ## TOML
         taplo # LSP.
-
-        ## Rust
-        clippy
-        rust-analyzer
-        rustfmt
 
         ## YAML
         yaml-language-server # LSP.

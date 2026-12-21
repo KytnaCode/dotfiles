@@ -31,6 +31,7 @@ return {
       javascript = javascript_formatters,
       javascriptreact = javascript_formatters,
       lua = { 'stylua' },
+      markdown = { 'rumdl' },
       nix = { 'alejandra' },
       python = { 'ruff_format', 'ruff_fix' },
       rust = { 'rustfmt' },
