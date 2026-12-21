@@ -31,6 +31,7 @@ in {
       config.common = {
         default = "hyprland,gnome";
         "org.freedesktop.impl.portal.FileChooser" = "termfilechooser";
+        "org.freedesktop.impl.portal.Secret" = "gnome-keyring";
       };
     };
 

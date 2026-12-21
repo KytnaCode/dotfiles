@@ -44,6 +44,8 @@
 
   services.logind.settings.Login.HandleLidSwitch = "ignore";
 
+  security.pam.services.login.kwallet.enable = lib.mkForce false;
+
   custom = {
     i18n.enable = true;
     input = {
