@@ -12,8 +12,8 @@ local function opts(extend)
 end
 
 -- Editing
-map('n', 'd', '"_d', opts({ desc = 'delete without copying' }))
-map({ 'n', 'o' }, 'x', 'd', opts({ desc = 'cut without copying' }))
+map({ 'n', 'x' }, 'd', '"_d', opts({ desc = 'delete without copying' }))
+map({ 'n', 'x' }, 'x', 'd', opts({ desc = 'cut text' }))
 map({ 'n', 'x' }, 'c', '"_c', opts({ desc = 'change without copying' }))
 map({ 'n', 'x' }, 'C', '"_C', opts({ desc = 'change without copying' }))
 map('n', '<leader>rn', '<CMD>Lspsaga rename<CR>', opts({ desc = 'rename symbol' }))
