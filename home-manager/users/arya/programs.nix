@@ -52,7 +52,6 @@
     brave # Old browser, migrating to floorp.
     filen-cli # Cloud storage.
     filen-desktop # Cloud storage.
-    floorp-bin # Browser.
     kdePackages.kclock # Timers and alarm app.
     lunacy # UI Design.
     manuskript # Novel writing software.
