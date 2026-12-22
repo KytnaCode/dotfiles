@@ -45,5 +45,5 @@ return {
     i(0),
     t({ '', '}' }),
   }),
-  s('eachsystem', t('eachSystem = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.texlivePackages.${system})')),
+  s('eachsystem', t('eachSystem = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system})')),
 }
