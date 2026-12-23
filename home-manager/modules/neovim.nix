@@ -105,6 +105,7 @@ in {
       extraPackages = with pkgs; [
         ## C++
         clang-tools
+        cmake-language-server
 
         ## Go
         golangci-lint # Formatter and Linter.

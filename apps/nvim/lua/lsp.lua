@@ -2,6 +2,7 @@ local servers = {
   'basedpyright',
   'bashls',
   'clangd',
+  'cmake',
   'cssls',
   'gopls',
   -- 'harper_ls',
