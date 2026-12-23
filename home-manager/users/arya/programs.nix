@@ -34,6 +34,8 @@
 
     yazi.enable = true;
 
+    yume-shell.enable = true;
+
     zellij.enable = false; # Terminal multiplexer.
 
     zsh.enable = true; # My shell.

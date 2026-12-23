@@ -17,6 +17,19 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    quickshell = {
+      url = "github:quickshell-mirror/quickshell?ref=v0.3.2";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    yume-shell = {
+      url = "github:kytnacode/yume-shell";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+        quickshell.follows = "quickshell";
+      };
+    };
+
     hyprland.url = "github:hyprwm/Hyprland";
 
     hyprcapture = {

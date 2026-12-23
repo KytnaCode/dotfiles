@@ -19,6 +19,7 @@
       tmux
       yamlfmt
       yazi
+      yume-shell
       user-dirs
       zellij
       zsh

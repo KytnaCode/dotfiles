@@ -13,6 +13,7 @@
     tmux = self + "/tmux";
     yamlfmt = self + "/yamlfmt";
     yazi = self + "/yazi";
+    yume-shell = self + "/yume-shell";
     zellij = self + "/zellij";
     zsh = {
       zshrc = self + "/zsh/.zshrc";

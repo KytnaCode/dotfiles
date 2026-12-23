@@ -82,9 +82,11 @@
         "nixpkgs": [
           "nixpkgs"
         ],
+        "quickshell": "quickshell",
         "shuck": "shuck",
         "yume": "yume",
-        "yume-bat": "yume-bat"
+        "yume-bat": "yume-bat",
+        "yume-shell": "yume-shell"
       },
       "locked": {
         "path": "../../home-manager",
@@ -621,6 +623,28 @@
         "type": "github"
       }
     },
+    "quickshell": {
+      "inputs": {
+        "nixpkgs": [
+          "dotfiles-hm",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791448974,
+        "narHash": "sha256-lPbqsyAD5ZoGFMZ1eqAlTULfeP5Nwhy+XvOowF7BE+E=",
+        "owner": "quickshell-mirror",
+        "repo": "quickshell",
+        "rev": "4f508be500dea6e5732cc3d50382a0048b17e7b1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "quickshell-mirror",
+        "ref": "v0.3.2",
+        "repo": "quickshell",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "apps": "apps",
@@ -817,6 +841,31 @@
       "original": {
         "owner": "kytnacode",
         "repo": "yume-bat",
+        "type": "github"
+      }
+    },
+    "yume-shell": {
+      "inputs": {
+        "nixpkgs": [
+          "dotfiles-hm",
+          "nixpkgs"
+        ],
+        "quickshell": [
+          "dotfiles-hm",
+          "quickshell"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798047908,
+        "narHash": "sha256-QBkvX0Tx3aCtAUIoppo3ZkKOLHPVRsAnUrLAKHPmtdk=",
+        "owner": "kytnacode",
+        "repo": "yume-shell",
+        "rev": "6e9b19816c7e03edd899b78a6a02ee9828ad9689",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kytnacode",
+        "repo": "yume-shell",
         "type": "github"
       }
     }

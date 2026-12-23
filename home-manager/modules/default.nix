@@ -17,6 +17,7 @@
   user-dirs = import ./user-dirts.nix;
   yamlfmt = import ./yamlfmt.nix {inherit apps;};
   yazi = import ./yazi.nix {inherit apps;};
+  yume-shell = import ./yume-shell.nix {inherit apps inputs;};
   zellij = import ./zellij.nix {inherit apps;};
   zsh = import ./zsh.nix {inherit apps;};
 }

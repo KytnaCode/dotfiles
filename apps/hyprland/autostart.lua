@@ -1,6 +1,9 @@
 local apps = require('apps')
 
 local autostart_applications = {
+  desktop_shell = {
+    cmd = 'quickshell -c yume',
+  },
   terminal = {
     cmd = apps.terminal,
     rules = {
