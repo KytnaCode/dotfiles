@@ -27,6 +27,7 @@ return {
   ---@type conform.setupOpts
   opts = {
     formatters_by_ft = {
+      cmake = { 'gersemi' },
       cpp = { 'clang-format' },
       go = { 'golangci-lint' },
       javascript = javascript_formatters,

@@ -106,6 +106,7 @@ in {
         ## C++
         clang-tools
         cmake-language-server
+        gersemi
 
         ## Go
         golangci-lint # Formatter and Linter.
