@@ -103,6 +103,9 @@ in {
       ];
 
       extraPackages = with pkgs; [
+        ## C++
+        clang-tools
+
         ## Go
         golangci-lint # Formatter and Linter.
         gopls # LSP.
