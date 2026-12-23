@@ -72,7 +72,7 @@ in {
         tiny-inline-diagnostic-nvim # Inline lsp diagnostics.
 
         # Utils
-        auto-session # Session management.
+        inputs.auto-session.packages.${pkgs.stdenv.hostPlatform.system}.auto-session # Session management.
         actions-preview-nvim # Previewer for code actions.
         block-sort-nvim # Sort blocks of code (flake input, not from nixpkgs)
         conform-nvim # Auto run formatters.

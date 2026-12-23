@@ -44,6 +44,28 @@
         "type": "github"
       }
     },
+    "auto-session": {
+      "inputs": {
+        "nixpkgs": [
+          "dotfiles-hm",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797982168,
+        "narHash": "sha256-uwO1M0uxDyFYvCNVX8j8d/Prvw15lgk+uaXDPR44gYA=",
+        "owner": "kytnacode",
+        "repo": "auto-session",
+        "rev": "503485090785e0cc77e15eb3f83b8eb77e3ae08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kytnacode",
+        "ref": "feat/add-nix-package",
+        "repo": "auto-session",
+        "type": "github"
+      }
+    },
     "block-sort-nvim": {
       "inputs": {
         "nixpkgs": [
@@ -71,6 +93,7 @@
         "apps": [
           "apps"
         ],
+        "auto-session": "auto-session",
         "block-sort-nvim": "block-sort-nvim",
         "home-manager": [
           "home-manager"

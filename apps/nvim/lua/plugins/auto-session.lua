@@ -1,19 +1,19 @@
 local allowed_dirs = {
   '/etc/dotfiles',
-  '~/Documents/Code',
+  '~/Documents/Code/**',
 }
 
---- Get absolute, normalized path ending with a '/'.
---- @param path string - input path.
-local function get_abs_path(path)
-  local res = vim.fs.normalize(vim.fs.abspath(path))
-
-  if not res:find('[/\\]$') then
-    res = res .. '/'
-  end
-
-  return res
-end
+-- --- Get absolute, normalized path ending with a '/'.
+-- --- @param path string - input path.
+-- local function get_abs_path(path)
+--   local res = vim.fs.normalize(vim.fs.abspath(path))
+--
+--   if not res:find('[/\\]$') then
+--     res = res .. '/'
+--   end
+--
+--   return res
+-- end
 
 return {
   'rmagatti/auto-session',
@@ -22,21 +22,22 @@ return {
   ---@module "auto-session"
   ---@type AutoSession.Config
   opts = {
-    auto_create = function()
-      local cwd = vim.fn.getcwd()
-
-      local expanded = get_abs_path(cwd)
-
-      for _, dir in ipairs(allowed_dirs) do
-        local expanded_allowed_dir = get_abs_path(dir)
-
-        if vim.startswith(expanded, expanded_allowed_dir) then
-          return true
-        end
-      end
-
-      return false
-    end,
+    allowed_dirs = allowed_dirs,
+    -- auto_create = function()
+    --   local cwd = vim.fn.getcwd()
+    --
+    --   local expanded = get_abs_path(cwd)
+    --
+    --   for _, dir in ipairs(allowed_dirs) do
+    --     local expanded_allowed_dir = get_abs_path(dir)
+    --
+    --     if vim.startswith(expanded, expanded_allowed_dir) then
+    --       return true
+    --     end
+    --   end
+    --
+    --   return false
+    -- end,
     bypass_save_filetypes = {
       'help',
     },
