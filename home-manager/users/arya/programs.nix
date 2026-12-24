@@ -73,6 +73,7 @@
     anki # Flashcards.
 
     # Util
+    kickstart # Templates.
     fzf # Fuzzy search.
     harper # Spell checker.
     jq # Work with JSON in terminal.
