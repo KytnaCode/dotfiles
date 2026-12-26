@@ -17,7 +17,7 @@ in {
       to = {
         type = "github";
         owner = "kytnacode";
-        repo = "templates";
+        repo = "flake-templates";
       };
     };
   };
