@@ -28,6 +28,7 @@ return {
   opts = {
     formatters_by_ft = {
       cmake = { 'gersemi' },
+      c = { 'clang-format' },
       cpp = { 'clang-format' },
       go = { 'golangci-lint' },
       javascript = javascript_formatters,
