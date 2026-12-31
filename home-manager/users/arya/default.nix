@@ -35,12 +35,13 @@
   nixpkgs = {
     config.allowUnfreePredicate = pkg:
       builtins.elem (lib.getName pkg) [
-        "lunacy"
-        "obsidian"
-        "spotify"
         "discord"
         "discord-unwrapped"
         "firefox-esr-140-bin-unwrapped" # TODO: Remove after upgrade to Zotero 11.
+        "lunacy"
+        "obsidian"
+        "spotify"
+        "vivaldi"
       ];
 
     config.permittedInsecurePackages = [

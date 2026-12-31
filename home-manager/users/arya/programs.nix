@@ -51,7 +51,8 @@
 
   home.packages = with pkgs; [
     # Productivity
-    brave # Old browser, migrating to floorp.
+    brave # Browser.
+    vivaldi # Trying out.
     filen-cli # Cloud storage.
     filen-desktop # Cloud storage.
     kdePackages.kclock # Timers and alarm app.
