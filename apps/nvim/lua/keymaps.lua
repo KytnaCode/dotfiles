@@ -33,6 +33,25 @@ map('t', '<C-j>', [[<C-\><C-n>]], opts({ desc = 'Unfocus terminal' }))
 
 -- Snippets
 
+-- Testing
+local neotest = require('neotest')
+
+map('n', '<leader>rr', function()
+  neotest.run.run()
+end, opts({ desc = 'run test under cursor' }))
+map('n', '<leader>rf', function()
+  neotest.run.run(vim.fn.expand('%'))
+end, opts({ desc = 'run tests from current file' }))
+map('n', '<leader>ro', function()
+  neotest.output.open()
+end, opts({ desc = 'show test output' }))
+map('n', '<leader>rp', function()
+  neotest.output_panel.toggle()
+end, opts({ desc = 'toggle test output panel' }))
+map('n', '<leader>rs', function()
+  neotest.summary.toggle()
+end, opts({ desc = 'toggle test summary' }))
+
 -- Pickers
 local pickers = Snacks.picker
 

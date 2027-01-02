@@ -30,12 +30,20 @@ return {
         ft = 'gitcommit',
         size = { width = 0.4 },
       },
+      {
+        ft = 'neotest-summary',
+        size = { width = 0.35 },
+      },
     },
     --- @type (Edgy.View.Opts|string)[]
     bottom = {
       {
         ft = 'trouble',
         size = { height = 0.15 },
+      },
+      {
+        ft = 'neotest-output-panel',
+        size = { height = 0.20 },
       },
     },
   },

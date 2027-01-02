@@ -72,15 +72,17 @@ in {
         tiny-inline-diagnostic-nvim # Inline lsp diagnostics.
 
         # Utils
-        inputs.auto-session.packages.${pkgs.stdenv.hostPlatform.system}.auto-session # Session management.
         actions-preview-nvim # Previewer for code actions.
         block-sort-nvim # Sort blocks of code (flake input, not from nixpkgs)
         conform-nvim # Auto run formatters.
         gitsigns-nvim # Git utils.
+        inputs.auto-session.packages.${pkgs.stdenv.hostPlatform.system}.auto-session # Session management.
         lspsaga-nvim # A bunch of lsp utilities.
         luasnip # Snippet support.
         mini-nvim # A bunch of QoL utilities.
         neo-tree-nvim # File tree.
+        neotest # Test runner.
+        neotest-golang # Neotest golang adapter.
         nvim-autopairs # Autopairs.
         nvim-lint # Auto run linters.
         nvim-surround # Fast surround keymaps.
@@ -94,9 +96,11 @@ in {
         vimtex # Better latex support.
 
         # Misc
+        FixCursorHold-nvim # Recommended by neotest.
         SchemaStore-nvim # Get json and yaml schemas from SchemaStore.
         ltex_extra-nvim # Handle LanguageTool code actions.
         nui-nvim # UI library, required by other plugins.
+        nvim-nio # Required by neotest.
         nvim-treesitter.withAllGrammars # Treesitter grammars.
         nvim-web-devicons # Use Nerdfont icons in UI.
         plenary-nvim # Utility library, required by other plugins.
@@ -111,6 +115,7 @@ in {
         ## Go
         golangci-lint # Formatter and Linter.
         gopls # LSP.
+        gotestsum # Used by neotest-golang.
 
         ## JS & TS.
         eslint_d # Linter.
